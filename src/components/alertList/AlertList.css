@@ -1,0 +1,65 @@
+.alert-container {
+    padding: 15px;
+    background-color: #2c2c3e;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.alert-container h2 {
+    margin-bottom: 15px;
+    color: #f0f0f0;
+}
+
+/* Three static columns for sensor types */
+.alert-columns {
+    display: flex;
+    gap: 15px;
+}
+
+.alert-column {
+    flex: 1;
+    background-color: #2f2f4a;
+    padding: 10px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.alert-column h3 {
+    text-align: center;
+    color: #f0f0f0;
+    margin-bottom: 10px;
+    font-size: 16px;
+    border-bottom: 1px solid #555;
+    padding-bottom: 5px;
+}
+
+.alert-card {
+    background-color: #3a3a50;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    margin-bottom: 8px;
+}
+
+.alert-card b {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.alert-card span {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #ff6b6b; /* red-ish for alert value */
+}
+
+.alert-card small {
+    font-size: 12px;
+    color: #c0c0c0;
+}
